@@ -1,1 +1,1 @@
-使用问题和建议请在 [Issue](https://github.com/jitwxs/163MusicLyrics/issues) 沟通。
+使用问题和建议请在 [Issue](https://github.com/LittleLionet/STool/issues) 沟通。
