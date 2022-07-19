@@ -61,3 +61,25 @@
 对未设置的检测点添加到已经设置过的检测点下面，添加到同一组下面的检测点云台位置，镜头焦距倍率都是一致.(本功能需要实际使用中验证效果是否合适).  
 ![16](https://user-images.githubusercontent.com/20569620/179686962-e797f46d-17ca-429f-9b16-6d741636e326.png)
 
+## 8.字典管理
+​对连接设备的系统字典做编辑.  
+<br />  1.识别类型  
+![17](https://user-images.githubusercontent.com/20569620/179690682-dcc18c50-8dd5-4c88-9396-5065f503814e.png)
+<br />  2.设备类型  
+![18](https://user-images.githubusercontent.com/20569620/179690805-3562afca-7a75-49b0-b198-9f5a83bdf759.png)
+<br />  3.巡检类型  
+![19](https://user-images.githubusercontent.com/20569620/179690935-86f5dabb-3373-48f0-a324-815fd404a57e.png)
+<br />  4.巡检结果  
+![20](https://user-images.githubusercontent.com/20569620/179691073-87847f2d-3372-41de-bb99-892b7b5cc89b.png)
+<br />  5.巡检类型  
+![21](https://user-images.githubusercontent.com/20569620/179691158-162d54aa-21a2-49e5-aa28-6f426e9dc324.png)
+<br />  6.定位算法  
+![22](https://user-images.githubusercontent.com/20569620/179691274-b72997e8-e392-4271-9e56-21234c21ccda.png)
+<br />  7.纲量  
+![23](https://user-images.githubusercontent.com/20569620/179691406-8b6517dc-d9f2-486c-b20c-e8d2df3ba6cb.png)
+<br />  8.机器人类型  
+![24](https://user-images.githubusercontent.com/20569620/179691560-3f6294b0-fcf7-4226-ad90-d1e3c8b79499.png)
+<br />  9.其他  
+暂无
+## 9.数据同步
+暂无
