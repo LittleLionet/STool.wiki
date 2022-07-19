@@ -38,3 +38,26 @@
 <br />  2.数据列表：  
 ![11](https://user-images.githubusercontent.com/20569620/179676759-b738ea36-44a2-4a3e-a878-58d12ddd817c.png)
 
+## 检测点设置
+编辑完成后的台账信息添加检测步骤以下是各个模块的具体说明
+<br />  1.设备树展示部分  
+点击设备树按钮刷新设备树  
+![12](https://user-images.githubusercontent.com/20569620/179684272-db8e5009-27af-4210-9316-d297a6c57f9e.png)  
+<br />  2.视频播放和调用车体  
+![13](https://user-images.githubusercontent.com/20569620/179684386-fbd6e1ce-fa56-402a-9e08-3a9096551da2.png)
+> 注意:
+> 1. 上面是可见光，下面是红外部分.
+> 2. 可见光和红外的视频播放是按比例全屏
+
+<br />  3.仪表设置  
+添加检测点识别步骤:  
+模板创建->对添加的步骤做对应的修改，具体的修改方式由按钮提示操作.  
+![14](https://user-images.githubusercontent.com/20569620/179685274-e60baabf-2f10-4d56-9b86-c447a1a242b4.png)
+<br />  4.红外设置  
+模板创建->对添加的步骤做对应的修改，具体的修改方式由按钮提示操作.  
+![15](https://user-images.githubusercontent.com/20569620/179685396-58671588-145c-4082-8368-24b0f2c981d6.png)
+
+## 测点批量处理
+对未设置的检测点添加到已经设置过的检测点下面，添加到同一组下面的检测点云台位置，镜头焦距倍率都是一致.(本功能需要实际使用中验证效果是否合适).  
+![16](https://user-images.githubusercontent.com/20569620/179686962-e797f46d-17ca-429f-9b16-6d741636e326.png)
+
