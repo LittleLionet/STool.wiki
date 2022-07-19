@@ -14,22 +14,18 @@
 ![4](https://user-images.githubusercontent.com/20569620/179652666-9c14dc5f-0686-4637-b5fc-09a7b0fc7fc2.png)
 > 注意：变电站编辑是编辑变电站的树层级结构
 > 1. 检测区域父ID,如果本条数据是根节点，则填写（#）
-> 2. 检测区域父ID,如果本条数据是子节点，则填写（父节点检测区域编号）
-
+> 2. 检测区域父ID,如果本条数据是子节点，则填写（父节点检测区域编号）  
 <br /> 3.变电站机器人映射：
 ![5](https://user-images.githubusercontent.com/20569620/179653059-c9fec5ea-bf30-4e14-b92d-3da359e8ed41.png)
 ## 停车位置配置
 预览变电站编辑的树结构，编辑机器巡检的地图，编辑机器巡检停车点，编辑机器巡检走的线
 <br /> 1.变电站树结构:  
 ![6](https://user-images.githubusercontent.com/20569620/179656297-792f9f86-9781-4d91-a1e8-2fa59b8d9cd2.png)
-
-<br /> 2.巡检地图编辑：
+<br /> 2.巡检地图编辑：  
 ![7](https://user-images.githubusercontent.com/20569620/179656369-f93f63e3-3422-464d-8572-b13c6316ab19.png)
-> 注意: 导航匹配地图为机器人导航地图ID
-
-<br /> 3.巡检停车点编辑：
+> 注意: 导航匹配地图为机器人导航地图ID  
+<br /> 3.巡检停车点编辑：  
 ![8](https://user-images.githubusercontent.com/20569620/179656613-733b6b7d-b686-4d88-b9cb-5fb64339ce6c.png)
-
-<br /> 4.巡检行走路线编辑：
+<br /> 4.巡检行走路线编辑：  
 ![9](https://user-images.githubusercontent.com/20569620/179656650-e812ecb5-5a8b-48ac-aee8-ee2870c2dcae.png)
 
