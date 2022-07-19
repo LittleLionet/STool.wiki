@@ -25,6 +25,7 @@
 <br /> 2.巡检地图编辑：  
 ![7](https://user-images.githubusercontent.com/20569620/179656369-f93f63e3-3422-464d-8572-b13c6316ab19.png)
 > 注意: 导航匹配地图为机器人导航地图ID  
+
 <br /> 3.巡检停车点编辑：  
 ![8](https://user-images.githubusercontent.com/20569620/179656613-733b6b7d-b686-4d88-b9cb-5fb64339ce6c.png)
 <br /> 4.巡检行走路线编辑：  
