@@ -22,8 +22,8 @@
 预览变电站编辑的树结构，编辑机器巡检的地图，编辑机器巡检停车点，编辑机器巡检走的线
 <br /> 1.变电站树结构：
 ![6](https://user-images.githubusercontent.com/20569620/179656297-792f9f86-9781-4d91-a1e8-2fa59b8d9cd2.png)
-<br /> 2.巡检地图编辑：
 
+<br /> 2.巡检地图编辑：
 ![7](https://user-images.githubusercontent.com/20569620/179656369-f93f63e3-3422-464d-8572-b13c6316ab19.png)
 > 注意: 导航匹配地图为机器人导航地图ID
 
