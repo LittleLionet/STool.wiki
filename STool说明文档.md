@@ -6,5 +6,10 @@
 <br />![机器人连接](https://user-images.githubusercontent.com/20569620/179645741-622f7997-a71a-48fe-acc8-8d8804b1291d.png)
 <br />机器人状态：  
 ![机器人状态](https://user-images.githubusercontent.com/20569620/179645790-f1cc8254-f31e-447d-a3a2-368fa9e7eb32.png)  
-
+## 变电站配置
+> 增加机器人、增加变电站、并配置之间的映射关系。如下图：
+<br />机器人编辑：
+![3](https://user-images.githubusercontent.com/20569620/179652595-1ff9cb7d-a813-4859-8a40-f34003e6c957.png)
+<br />变电站编辑：
+![4](https://user-images.githubusercontent.com/20569620/179652666-9c14dc5f-0686-4637-b5fc-09a7b0fc7fc2.png)
 
