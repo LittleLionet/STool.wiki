@@ -8,8 +8,10 @@
 ![机器人状态](https://user-images.githubusercontent.com/20569620/179645790-f1cc8254-f31e-447d-a3a2-368fa9e7eb32.png)  
 ## 变电站配置
 增加机器人、增加变电站、并配置之间的映射关系。如下图：
+
 <br />机器人编辑：
 ![3](https://user-images.githubusercontent.com/20569620/179652595-1ff9cb7d-a813-4859-8a40-f34003e6c957.png)
+
 <br />变电站编辑：
 ![4](https://user-images.githubusercontent.com/20569620/179652666-9c14dc5f-0686-4637-b5fc-09a7b0fc7fc2.png)
 
@@ -28,4 +30,10 @@
 
 ![7](https://user-images.githubusercontent.com/20569620/179656369-f93f63e3-3422-464d-8572-b13c6316ab19.png)
 > 注意: 导航匹配地图为机器人导航地图ID
+
+<br />巡检停车点编辑：
+![8](https://user-images.githubusercontent.com/20569620/179656613-733b6b7d-b686-4d88-b9cb-5fb64339ce6c.png)
+
+<br />巡检行走路线编辑：
+![9](https://user-images.githubusercontent.com/20569620/179656650-e812ecb5-5a8b-48ac-aee8-ee2870c2dcae.png)
 
