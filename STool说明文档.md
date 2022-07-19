@@ -20,7 +20,7 @@
 ![5](https://user-images.githubusercontent.com/20569620/179653059-c9fec5ea-bf30-4e14-b92d-3da359e8ed41.png)
 ## 停车位置配置
 预览变电站编辑的树结构，编辑机器巡检的地图，编辑机器巡检停车点，编辑机器巡检走的线
-<br /> 1.变电站树结构：
+<br /> 1.变电站树结构:
 
 ![6](https://user-images.githubusercontent.com/20569620/179656297-792f9f86-9781-4d91-a1e8-2fa59b8d9cd2.png)
 
