@@ -1,7 +1,7 @@
 ## 概述
 &emsp;&emsp;本软件是为了配合SR-Robot系列硬件系统开发。主要的功能模块包含：机器人管理、变电站配置、停车位配置、台账管理、检测点设置、测点批量处理、字典管理、数据同步。
 ### 安装
-&emsp;[下载安装包SToolSetup.exe](https://github.com/LittleLionet/STool/wiki/STool%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3/_edit) 进行安装。
+&emsp;[下载安装包SToolSetup.exe](https://github.com/LittleLionet/STool/releases) 进行安装。
 ## 一、机器人管理
 &emsp;连接管理多台机器人，通过本模块可以连接机器人。连接成功后可查看机器人的相机类型、相机地址、以及分辨率，状态栏可查看连接机器人的信号状态、机器人电量、充电状态、机器人位置信息、机器人停车点位置。
 1.机器人端本体配置  
