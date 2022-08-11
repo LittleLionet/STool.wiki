@@ -1,7 +1,7 @@
 ## 概述
 &emsp;&emsp;本软件是为了配合SR-Robot系列硬件系统开发。主要的功能模块包含：机器人管理、变电站配置、停车位配置、台账管理、检测点设置、测点批量处理、字典管理、数据同步。
 ### 安装
-&emsp;下载安装包SToolSetup.exe 进行安装。
+&emsp;[下载安装包SToolSetup.exe](https://github.com/LittleLionet/STool/wiki/STool%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3/_edit) 进行安装。
 ## 一、机器人管理
 &emsp;连接管理多台机器人，通过本模块可以连接机器人。连接成功后可查看机器人的相机类型、相机地址、以及分辨率，状态栏可查看连接机器人的信号状态、机器人电量、充电状态、机器人位置信息、机器人停车点位置。
 1.机器人端本体配置  
@@ -160,58 +160,58 @@
 > <font color=red> 4.水印模板位置: 低倍相应机器人IP位置下面的 SY_TemplateImage文件夹中。</font>  
 
 ### 4.红外设置  
-模板创建->对添加的步骤做对应的修改，具体的修改方式由按钮提示操作.  
-![15](https://user-images.githubusercontent.com/20569620/182095696-ac1f7b0f-fc6c-4d96-bd7f-7bca612a2c59.png)
+&emsp;模板创建->对添加的步骤做对应的修改，具体的修改方式由按钮提示操作.  
+&emsp;![15](https://user-images.githubusercontent.com/20569620/182095696-ac1f7b0f-fc6c-4d96-bd7f-7bca612a2c59.png)
 > <font color=red>注意:</font>
 > <font color=red> 1.红外设置：自动对焦，获取焦距、近焦、远焦、获取焦距支持室外机器人，室内机器人红外相机不支持这些功能。</font>
 
 ### 5.局放检测  
-模板创建->对添加的步骤做对应的修改，具体的修改方式由按钮提示操作.  
-![15 1](https://user-images.githubusercontent.com/20569620/182095791-2510fd77-cf2b-4214-ba14-6009de0ed06d.png)
+&emsp;模板创建->对添加的步骤做对应的修改，具体的修改方式由按钮提示操作.  
+&emsp;![15 1](https://user-images.githubusercontent.com/20569620/182095791-2510fd77-cf2b-4214-ba14-6009de0ed06d.png)
 ### 6.振动检测  
-模板创建->对添加的步骤做对应的修改，具体的修改方式由按钮提示操作.  
-![15 2](https://user-images.githubusercontent.com/20569620/182095945-b4e37ea2-402b-467b-9349-e96afeb2e2e6.png)
+&emsp;模板创建->对添加的步骤做对应的修改，具体的修改方式由按钮提示操作.  
+&emsp;![15 2](https://user-images.githubusercontent.com/20569620/182095945-b4e37ea2-402b-467b-9349-e96afeb2e2e6.png)
 ### 7.录像检测 
-模板创建->对添加的步骤做对应的修改，具体的修改方式由按钮提示操作.   
-![15 3](https://user-images.githubusercontent.com/20569620/182096152-30c575c9-86c8-46de-a513-e794595d6f7a.png)
+&emsp;模板创建->对添加的步骤做对应的修改，具体的修改方式由按钮提示操作.   
+&emsp;![15 3](https://user-images.githubusercontent.com/20569620/182096152-30c575c9-86c8-46de-a513-e794595d6f7a.png)
 ### 8.音频检测  
-模板创建->对添加的步骤做对应的修改，具体的修改方式由按钮提示操作.  
-![15 4](https://user-images.githubusercontent.com/20569620/182096340-af443f0c-fae8-4e54-b174-153c2bfe0a8a.png)
+&emsp;模板创建->对添加的步骤做对应的修改，具体的修改方式由按钮提示操作.  
+&emsp;![15 4](https://user-images.githubusercontent.com/20569620/182096340-af443f0c-fae8-4e54-b174-153c2bfe0a8a.png)
 > <font color=red>注意:</font>
 > <font color=red> 1.音频采集分为从麦克风获取或是用测振仪器获取音频信息。</font>
 
 ### 9.三相测温  
-暂无：期待后续开发  
+&emsp;暂无：期待后续开发  
 ## 六、测点批量处理  
-对未设置的检测点添加到已经设置过的检测点下面，添加到同一组下面的检测点云台位置，镜头焦距倍率都是一致.(本功能需要实际使用中验证效果是否合适).  
-![16](https://user-images.githubusercontent.com/20569620/182097057-0d3d29c4-99fe-4683-8a2e-c4b174e276b7.png)
+&emsp;对未设置的检测点添加到已经设置过的检测点下面，添加到同一组下面的检测点云台位置，镜头焦距倍率都是一致.(本功能需要实际使用中验证效果是否合适).  
+![16](https://user-images.githubusercontent.com/20569620/184125568-c45a6cdc-d987-4394-a8e8-74fcbac3adbc.png)  
 ## 七、字典管理
-​对连接设备的系统字典做编辑.  
+​&emsp;对连接设备的系统字典做编辑.  
 ### 1.识别类型  
-识别类型：机器人能识别的仪表的类型。  
-![17](https://user-images.githubusercontent.com/20569620/182097322-f70e9e72-4919-4e41-9b1c-00ff500854c8.png)
+&emsp;&emsp;识别类型：机器人能识别的仪表的类型。对应与台账信息中检测点类型.  
+&emsp;&emsp;![17](https://user-images.githubusercontent.com/20569620/182097322-f70e9e72-4919-4e41-9b1c-00ff500854c8.png)  
 ### 2.设备类型  
-设备类型：机器人能识别的设备（本页是以变电站设备类型为例）  
-![18](https://user-images.githubusercontent.com/20569620/182097423-f00b1e21-3bd4-4d7d-9f8c-a465fb64019a.png)
+&emsp;&emsp;设备类型：机器人能识别的设备（本页是以变电站设备类型为例）对应与台账信息中的测点小类.  
+&emsp;&emsp;![18](https://user-images.githubusercontent.com/20569620/182097423-f00b1e21-3bd4-4d7d-9f8c-a465fb64019a.png)  
 ### 3.巡检动作  
-巡检动作：巡检中机器人能做的识别步骤，本步骤对应与”检测点设置“中。  
-![19](https://user-images.githubusercontent.com/20569620/182097655-15488c8a-e776-4755-893b-252e6695afc4.png)
+&emsp;&emsp;巡检动作：巡检中机器人能做的识别步骤，对应与”检测点设置“中的检测步骤。 
+&emsp;&emsp;![19](https://user-images.githubusercontent.com/20569620/182097655-15488c8a-e776-4755-893b-252e6695afc4.png)  
 ### 4.巡检结果  
-巡检结果对应，识别程序识别出的结果的转化数值。  
-![20](https://user-images.githubusercontent.com/20569620/182097879-7901d1f5-ef5b-44b9-a4de-c94930946a6a.png)
+&emsp;&emsp;巡检结果对应，识别程序识别出的结果的转化数值。  
+&emsp;&emsp;![20](https://user-images.githubusercontent.com/20569620/182097879-7901d1f5-ef5b-44b9-a4de-c94930946a6a.png)  
 ### 5.巡检类型  
-巡检类型：巡检的类型。  
-![21](https://user-images.githubusercontent.com/20569620/182098033-73f237e2-0029-4b7e-b454-5130121dbd8e.png)
+&emsp;&emsp;巡检类型：巡检的类型。  
+&emsp;&emsp;![21](https://user-images.githubusercontent.com/20569620/182098033-73f237e2-0029-4b7e-b454-5130121dbd8e.png)  
 ### 6.定位算法  
-对应与“检测点设置中的->低倍算法”.  
-![22](https://user-images.githubusercontent.com/20569620/182098107-60eb22c6-e0a0-4855-849d-3f80b682632d.png)
+&emsp;&emsp;对应与“检测点设置中的->低倍算法”.  
+&emsp;&emsp;![22](https://user-images.githubusercontent.com/20569620/182098107-60eb22c6-e0a0-4855-849d-3f80b682632d.png)  
 ### 7.纲量  
-纲量为检测设备的数值单位(后期需要不断的补充)。    
-![23](https://user-images.githubusercontent.com/20569620/182098212-6a9747f6-ad21-4e74-9299-6adfd0db6c2b.png)
+&emsp;&emsp;纲量为检测设备的数值单位(后期需要不断的补充)。对应与台账信息中的纲量单位   
+&emsp;&emsp;![23](https://user-images.githubusercontent.com/20569620/182098212-6a9747f6-ad21-4e74-9299-6adfd0db6c2b.png)  
 ### 8.机器人类型  
-机器人类型：现在的机器人配置。  
-![24](https://user-images.githubusercontent.com/20569620/182098322-3e195df2-074a-49a5-a13b-767d977efb66.png)
+&emsp;&emsp;机器人类型：现在的机器人配置。  
+&emsp;&emsp;![24](https://user-images.githubusercontent.com/20569620/182098322-3e195df2-074a-49a5-a13b-767d977efb66.png)  
 ### 9.其他  
-暂无
+&emsp;暂无
 ## 八、数据同步
-暂无
+&emsp;暂无
